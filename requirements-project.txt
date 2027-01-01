@@ -1,0 +1,10 @@
+numpy
+scipy
+matplotlib
+gwpy
+gwosc
+pycbc
+astropy
+h5py
+jupyterlab
+ipykernel
