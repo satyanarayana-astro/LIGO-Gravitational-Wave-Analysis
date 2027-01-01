@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite it."
+type: software
+title: "GW150914: Computational Analysis of a Gravitational-Wave Event"
+authors:
+  - family-names: "Satyanarayana"
+    given-names: "N."
+repository-code: "https://github.com/satyanarayana-astro/LIGO-Gravitational-Wave-Analysis"
+abstract: >
+  An undergraduate computational analysis of the GW150914 gravitational-wave
+  event using LIGO open data, GWpy, and PyCBC.
+keywords:
+  - Gravitational waves
+  - LIGO
+  - GW150914
+  - Computational astrophysics
+  - General relativity
