@@ -55,6 +55,34 @@ Data source: [Gravitational Wave Open Science Center (GWOSC)](https://gwosc.org/
 | h5py | HDF5 data handling |
 | JupyterLab | Interactive notebooks |
 
+### Reproducibility and Environment Verification
+
+The project dependencies were installed and tested in a clean Python virtual environment.
+
+**Tested environment:**
+- Python 3.14.5
+- GWpy 4.2.0
+- PyCBC 2.12.1
+- NumPy 2.4.5
+- SciPy 1.17.1
+- Matplotlib 3.10.9
+- Astropy 7.2.0
+- GWOSC 0.8.3
+- h5py 3.16.0
+- JupyterLab 4.5.7
+
+**Verification performed:**
+- Successful import of all major scientific dependencies.
+- Successful generation of an IMRPhenomD waveform using PyCBC.
+- Successful creation of a GWpy TimeSeries.
+- Successful access to the original GW150914 HDF5 strain dataset.
+- Successful construction of a calibrated GWpy TimeSeries from the HDF5 strain samples.
+- Successful dependency consistency check using `pip check`.
+
+**HDF5 compatibility note:** The standard GWpy HDF5 reader encountered a metadata compatibility issue with the `Npoints` attribute in the supplied data file. The strain samples and timing metadata were therefore loaded explicitly using h5py and passed to GWpy. The original data file was not modified.
+
+These checks verify the core environment and data-loading operations. They do not constitute a complete independent rerun of every notebook.
+
 ## Installation
 
 Clone the repository:
